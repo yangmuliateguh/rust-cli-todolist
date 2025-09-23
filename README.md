@@ -1,7 +1,3 @@
-Tentu! Berikut adalah **README.md** profesional dan ringkas yang menggambarkan proyek CLI Todo List kamu — **tanpa menyebut logging, tanpa dependensi tambahan, murni fokus pada logika dan struktur yang telah kita bangun bersama**.
-
----
-
 # 📋 Rust CLI Todo List
 
 > Aplikasi Command-Line Interface (CLI) sederhana untuk mengelola daftar tugas (todo) harian, dibangun dengan bahasa pemrograman **Rust**.  
