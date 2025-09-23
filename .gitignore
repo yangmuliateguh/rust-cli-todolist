@@ -1,0 +1,42 @@
+# Target directory (hasil build)
+/target/
+
+# Lokal configuration (misalnya untuk editor atau tool lokal)
+Cargo.lock
+**/*.rs.bk
+
+# Environment files (jika ada)
+.env
+.env.local
+
+# IDE / Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Log files
+*.log
+
+# Rust Analyzer (jika pakai)
+rust-analyzer/
+
+# Binary executable (opsional, jika kamu build binary dan tidak ingin commit)
+# Tapi biasanya cukup ignore /target/, karena binary ada di dalamnya
+# myapp_cli  # ganti dengan nama binary kamu
+
+# Coverage results (jika pakai coverage tool)
+coverage/
+*.profdata
+*.gcda
+*.gcno
+
+# Debug artifacts
+debug/
